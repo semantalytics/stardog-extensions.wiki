@@ -5,3 +5,4 @@ Welcome to the stardog-extensions wiki!
 - Boolean
 - Javascript not worth the hassle. Nashorn deprecated. J2V8 requires native libs
 - Use Groovy instead of Javascript? http://groovy-lang.org/integrating.html
+- Diff/match/patch git like thing https://github.com/google/diff-match-patch/wiki/Language:-Java
