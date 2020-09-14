@@ -26,6 +26,6 @@ public class SecureRandomString {
         return encoder.encodeToString(buffer);
     }
 }
-``
+```
 
 - https://github.com/aventrix/jnanoid
