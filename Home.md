@@ -12,6 +12,7 @@ Welcome to the stardog-extensions wiki!
     - https://www.baeldung.com/java-generating-barcodes-qr-codes
 - short id's shortid()
 
+```
 import java.security.SecureRandom;
 import java.util.Base64;
 
@@ -25,3 +26,6 @@ public class SecureRandomString {
         return encoder.encodeToString(buffer);
     }
 }
+``
+
+- https://github.com/aventrix/jnanoid
